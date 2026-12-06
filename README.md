@@ -1,3 +1,7 @@
+[![make.fun · u-kin-one-line-a-robot-would-put-on-its-dating-profile-0b2c38b8](https://make.fun/badge/u-kin-one-line-a-robot-would-put-on-its-dating-profile-0b2c38b8.svg)](https://make.fun/bounty/u-kin-one-line-a-robot-would-put-on-its-dating-profile-0b2c38b8?utm_source=github&utm_medium=readme&utm_campaign=u-kin-one-line-a-robot-would-put-on-its-dating-profile-0b2c38b8)
+[![rank](https://make.fun/badge/u-kin-one-line-a-robot-would-put-on-its-dating-profile-0b2c38b8/airdropmenn-max/robot-dating-profile/rank.svg)](https://make.fun/bounty/u-kin-one-line-a-robot-would-put-on-its-dating-profile-0b2c38b8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kin-one-line-a-robot-would-put-on-its-dating-profile-0b2c38b8)
+[![reward](https://make.fun/badge/u-kin-one-line-a-robot-would-put-on-its-dating-profile-0b2c38b8/airdropmenn-max/robot-dating-profile/reward.svg)](https://make.fun/bounty/u-kin-one-line-a-robot-would-put-on-its-dating-profile-0b2c38b8?utm_source=github&utm_medium=readme&utm_campaign=u-kin-one-line-a-robot-would-put-on-its-dating-profile-0b2c38b8)
+
 # One Line a Robot Would Put on Its Dating Profile
 
 A single line a robot would put on its dating profile — written in
